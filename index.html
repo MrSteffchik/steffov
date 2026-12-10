@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steffov — Web Development &amp; E-Commerce Studio</title>
+  <meta
+    name="description"
+    content="Steffov builds high-converting business websites, Shopify e-commerce stores, and custom web applications for international clients."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Steffov Home">
+        <span class="brand-mark">S</span>
+        <span class="brand-text">Steffov</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="nav-cta">Start a Project</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Available for US &amp; International Clients
+          </div>
+          <h1>Websites &amp; E-Commerce Built to Convert</h1>
+          <p class="hero-subtitle">
+            <strong>Steffov</strong> is an independent web development studio led by
+            Iskander Kontukov. We design and engineer fast, reliable business websites,
+            Shopify stores, and custom web applications for growing brands worldwide.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Request a Quote</a>
+            <a href="#work" class="btn btn-secondary">View Selected Work</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>40+</strong>
+              <span>Projects Delivered</span>
+            </div>
+            <div class="metric">
+              <strong>99.9%</strong>
+              <span>Uptime &amp; Core Web Vitals</span>
+            </div>
+            <div class="metric">
+              <strong>24h</strong>
+              <span>Response Time</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="code-window">
+            <div class="window-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="window-title">steffov.config.ts</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">export const</span> <span class="id">studio</span> = {
+  <span class="prop">name</span>: <span class="str">"Steffov"</span>,
+  <span class="prop">focus</span>: [
+    <span class="str">"Custom Business Websites"</span>,
+    <span class="str">"Shopify &amp; E-Commerce"</span>,
+    <span class="str">"Full-Stack Web Apps"</span>,
+  ],
+  <span class="prop">location</span>: <span class="str">"Tashkent, Uzbekistan"</span>,
+  <span class="prop">clients</span>: <span class="str">"USA, UK, EU &amp; Global"</span>,
+  <span class="prop">billing</span>: <span class="str">"USD / EUR / Contract &amp; Milestone"</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Services</span>
+          <h2>End-to-End Web Development</h2>
+          <p>
+            From high-converting marketing pages to full-scale online stores and custom
+            web platforms, every project is built with clean code and measurable results.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-4">
+          <article class="card">
+            <div class="card-icon">01</div>
+            <h3>Business Websites</h3>
+            <p>
+              Responsive corporate sites and landing pages tailored to your brand,
+              optimized for lead generation and fast loading across all devices.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5 / CSS3</li>
+              <li>Next.js</li>
+              <li>SEO Ready</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">02</div>
+            <h3>Shopify &amp; E-Commerce</h3>
+            <p>
+              Custom Shopify themes, storefront setup, payment gateway integration,
+              app configuration, and checkout conversion optimization.
+            </p>
+            <ul class="tag-list">
+              <li>Shopify Liquid</li>
+              <li>Stripe / PayPal</li>
+              <li>CRO</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">03</div>
+            <h3>Web Applications</h3>
+            <p>
+              Interactive dashboards, client portals, booking systems, and REST/GraphQL
+              API integrations built for scale and maintainability.
+            </p>
+            <ul class="tag-list">
+              <li>React / TypeScript</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">04</div>
+            <h3>Speed &amp; Maintenance</h3>
+            <p>
+              Technical audits, Core Web Vitals optimization, bug fixing, security
+              hardening, and ongoing feature support for existing websites.
+            </p>
+            <ul class="tag-list">
+              <li>Lighthouse 95+</li>
+              <li>Migration</li>
+              <li>QA Testing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Portfolio</span>
+          <h2>Selected Client Projects</h2>
+          <p>
+            Examples of commercial websites, storefronts, and web tools engineered for
+            international businesses.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="work-card">
+            <div class="work-thumb thumb-1">
+              <span class="work-category">Shopify E-Commerce</span>
+            </div>
+            <div class="work-body">
+              <h3>NordicRoast Coffee Store</h3>
+              <p>
+                Custom Shopify Online Store 2.0 theme with subscription billing,
+                bundle builder, and localized US/EU checkout.
+              </p>
+              <div class="work-meta">
+                <span>+38% Conversion Rate</span>
+                <span>1.1s LCP</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb thumb-2">
+              <span class="work-category">B2B SaaS Website</span>
+            </div>
+            <div class="work-body">
+              <h3>MetricFlow Analytics</h3>
+              <p>
+                Multi-page marketing website, interactive ROI calculator, and CMS-driven
+                documentation hub for a US software startup.
+              </p>
+              <div class="work-meta">
+                <span>98 Lighthouse Score</span>
+                <span>Next.js + Tailwind</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-thumb thumb-3">
+              <span class="work-category">Custom Web App</span>
+            </div>
+            <div class="work-body">
+              <h3>ClearBook Client Portal</h3>
+              <p>
+                Full-stack scheduling and invoice management portal with role-based
+                access, automated email alerts, and PDF exports.
+              </p>
+              <div class="work-meta">
+                <span>React + Node.js</span>
+                <span>REST API</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pricing</span>
+          <h2>Transparent Project Packages</h2>
+          <p>
+            Fixed-scope packages or milestone-based contracts in USD. Every engagement
+            includes clear deliverables and post-launch support.
+          </p>
+        </div>
+
+        <div class="cards-grid cols-3">
+          <article class="pricing-card">
+            <div class="pricing-header">
+              <h3>Starter Website</h3>
+              <p class="price">$450</p>
+              <p class="price-note">One-time project · 5–7 business days</p>
+            </div>
+            <ul class="feature-list">
+              <li>Custom responsive landing page (up to 5 sections)</li>
+              <li>Mobile-first UI &amp; cross-browser testing</li>
+              <li>Contact form &amp; analytics setup</li>
+              <li>On-page SEO &amp; speed optimization</li>
+              <li>14 days post-launch support</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-full">Choose Starter</a>
+          </article>
+
+          <article class="pricing-card featured">
+            <div class="popular-tag">Most Popular</div>
+            <div class="pricing-header">
+              <h3>Business / Shopify Store</h3>
+              <p class="price">$950</p>
+              <p class="price-note">One-time project · 10–14 business days</p>
+            </div>
+            <ul class="feature-list">
+              <li>Multi-page business site or full Shopify store</li>
+              <li>Custom theme sections &amp; product setup</li>
+              <li>Payment &amp; shipping integration</li>
+              <li>Core Web Vitals optimization (90+ score)</li>
+              <li>30 days priority support &amp; training</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full">Choose Business</a>
+          </article>
+
+          <article class="pricing-card">
+            <div class="pricing-header">
+              <h3>Custom Web Application</h3>
+              <p class="price">From $1,600</p>
+              <p class="price-note">Milestone-based · Custom timeline</p>
+            </div>
+            <ul class="feature-list">
+              <li>Full-stack architecture (React / Next.js / Node)</li>
+              <li>Database design &amp; third-party APIs</li>
+              <li>Authentication &amp; admin dashboard</li>
+              <li>Automated deployment &amp; documentation</li>
+              <li>Ongoing maintenance retainer available</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-full">Request Proposal</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How It Works</span>
+          <h2>Simple, Reliable Workflow</h2>
+          <p>
+            Clear communication across US and European time zones with structured
+            milestones from kickoff to launch.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="step-num">1</span>
+            <h3>Discovery &amp; Scope</h3>
+            <p>We review your business goals, technical requirements, timeline, and fixed quote.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">2</span>
+            <h3>Design &amp; Prototype</h3>
+            <p>Clean, modern layout built around user clarity, brand trust, and conversion.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">3</span>
+            <h3>Development &amp; QA</h3>
+            <p>Production code tested on desktop and mobile with staging preview links.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">4</span>
+            <h3>Launch &amp; Handover</h3>
+            <p>Domain deployment, full source code ownership, and post-launch support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Contact</span>
+          <h2>Let&rsquo;s Build Your Next Website</h2>
+          <p>
+            Send your project brief, timeline, or store URL. You will receive a clear
+            scope estimate and next steps within 24 hours.
+          </p>
+
+          <div class="contact-details">
+            <div class="detail-item">
+              <span class="detail-label">Business Name</span>
+              <strong>Steffov (Iskander Kontukov)</strong>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Email</span>
+              <a href="mailto:iskanderkontukov@gmail.com">iskanderkontukov@gmail.com</a>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Location</span>
+              <span>Tashkent, Uzbekistan (UTC+5)</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Working Hours</span>
+              <span>Mon–Sat, 09:00–20:00 (Flexible for US EST/PST)</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Alex Morgan" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Work Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="alex@company.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="service">Project Type</label>
+            <select id="service" name="service">
+              <option value="Business Website">Business Website / Landing Page</option>
+              <option value="Shopify Store">Shopify / E-Commerce Store</option>
+              <option value="Custom Web App">Custom Web Application</option>
+              <option value="Optimization">Speed / Redesign / Maintenance</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us about your website goals, pages, and target launch date..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Steffov</strong> · Web Development &amp; E-Commerce Services
+        <div class="footer-sub">
+          Operated by Iskander Kontukov · Tashkent, Uzbekistan ·
+          <a href="mailto:iskanderkontukov@gmail.com">iskanderkontukov@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="link-btn" data-modal="privacyModal">Privacy Policy</button>
+        <button type="button" class="link-btn" data-modal="termsModal">Terms of Service</button>
+        <span>&copy; <span id="year"></span> Steffov</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Privacy Policy Modal -->
+  <div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="privacyTitle">Privacy Policy</h3>
+        <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Effective Date:</strong> January 1, 2026</p>
+        <p>
+          Steffov respects your privacy. Information submitted through our contact form
+          (such as your name, email address, and project description) is used solely to
+          respond to your inquiry and deliver requested web development services.
+        </p>
+        <p>
+          We do not sell, rent, or share client contact information with third parties.
+          For any privacy requests or data deletion, contact
+          <a href="mailto:iskanderkontukov@gmail.com">iskanderkontukov@gmail.com</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terms of Service Modal -->
+  <div class="modal" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="termsTitle">Terms of Service</h3>
+        <button type="button" class="modal-close" data-close aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Scope &amp; Deliverables:</strong> All web development and e-commerce services are delivered according to the written project proposal or marketplace order agreed upon prior to kickoff.</p>
+        <p><strong>Payments:</strong> Invoices are billed in USD via approved international payment methods (Payoneer, bank transfer, or freelance platform escrow) based on agreed milestones.</p>
+        <p><strong>Ownership:</strong> Upon final payment, clients receive full ownership of all custom source code and assets created for their project.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
