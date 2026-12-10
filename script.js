@@ -21,54 +21,18 @@ const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 
 if (contactForm && formStatus) {
-  contactForm.addEventListener("submit", async (event) => {
-    event.preventDefault();
+  contactForm.addEventListener("submit", (event) => {
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
-    const service = document.getElementById("service").value;
     const message = document.getElementById("message").value.trim();
-    const submitBtn = contactForm.querySelector('button[type="submit"]');
 
     if (!name || !email || !message) {
+      event.preventDefault();
       formStatus.textContent = "Please fill in all required fields.";
       return;
     }
 
-    if (submitBtn) submitBtn.disabled = true;
-    formStatus.textContent = "Sending your inquiry...";
-
-    try {
-      const response = await fetch("https://formsubmit.co/ajax/iskanderkontukov@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          name,
-          email,
-          service,
-          message,
-          _subject: `[Steffov Inquiry] ${service} — ${name}`,
-          _template: "table",
-        }),
-      });
-
-      const data = await response.json();
-      if (response.ok && (data.success === "true" || data.success === true)) {
-        formStatus.textContent =
-          "Thank you! Your inquiry has been sent. We will reply within 24 hours.";
-        contactForm.reset();
-      } else {
-        formStatus.textContent =
-          "Could not send right now. Please email iskanderkontukov@gmail.com directly.";
-      }
-    } catch {
-      formStatus.textContent =
-        "Network error. Please email iskanderkontukov@gmail.com directly.";
-    } finally {
-      if (submitBtn) submitBtn.disabled = false;
-    }
+    formStatus.textContent = "Submitting your inquiry...";
   });
 }
 
