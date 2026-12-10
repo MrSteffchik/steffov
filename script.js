@@ -21,18 +21,55 @@ const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 
 if (contactForm && formStatus) {
-  contactForm.addEventListener("submit", (event) => {
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
+    const service = document.getElementById("service").value;
     const message = document.getElementById("message").value.trim();
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
 
     if (!name || !email || !message) {
-      event.preventDefault();
       formStatus.textContent = "Please fill in all required fields.";
       return;
     }
 
-    formStatus.textContent = "Submitting your inquiry...";
+    if (submitBtn) submitBtn.disabled = true;
+    formStatus.textContent = "Sending your inquiry...";
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "3ff0f962-8e27-4a51-8059-0bac200206af",
+          subject: `[Steffov Inquiry] ${service} — ${name}`,
+          from_name: "Steffov Website",
+          name,
+          email,
+          service,
+          message,
+        }),
+      });
+
+      const data = await response.json();
+      if (response.ok && data.success) {
+        formStatus.textContent =
+          "Thank you! Your inquiry has been sent. We will reply within 24 hours.";
+        contactForm.reset();
+      } else {
+        formStatus.textContent =
+          "Could not send right now. Please email iskanderkontukov@gmail.com directly.";
+      }
+    } catch {
+      formStatus.textContent =
+        "Network error. Please email iskanderkontukov@gmail.com directly.";
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
   });
 }
 
