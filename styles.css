@@ -437,10 +437,23 @@ a {
 .work-meta {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  gap: 12px;
   font-size: 0.82rem;
   color: #a5b4fc;
   padding-top: 14px;
   border-top: 1px solid var(--surface-border);
+}
+
+.inline-link,
+.work-link {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+.inline-link:hover,
+.work-link:hover {
+  text-decoration: underline;
 }
 
 /* Pricing */
