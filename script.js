@@ -21,27 +21,54 @@ const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 
 if (contactForm && formStatus) {
-  contactForm.addEventListener("submit", (event) => {
+  contactForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const name = document.getElementById("name").value.trim();
     const email = document.getElementById("email").value.trim();
     const service = document.getElementById("service").value;
     const message = document.getElementById("message").value.trim();
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
 
     if (!name || !email || !message) {
       formStatus.textContent = "Please fill in all required fields.";
       return;
     }
 
-    const subject = encodeURIComponent(`[Steffov Inquiry] ${service} — ${name}`);
-    const body = encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\nProject Type: ${service}\n\nDetails:\n${message}`
-    );
+    if (submitBtn) submitBtn.disabled = true;
+    formStatus.textContent = "Sending your inquiry...";
 
-    formStatus.textContent =
-      "Thank you! Opening your email client to send the inquiry to iskanderkontukov@gmail.com.";
-    window.location.href = `mailto:iskanderkontukov@gmail.com?subject=${subject}&body=${body}`;
-    contactForm.reset();
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/iskanderkontukov@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          service,
+          message,
+          _subject: `[Steffov Inquiry] ${service} — ${name}`,
+          _template: "table",
+        }),
+      });
+
+      const data = await response.json();
+      if (response.ok && (data.success === "true" || data.success === true)) {
+        formStatus.textContent =
+          "Thank you! Your inquiry has been sent. We will reply within 24 hours.";
+        contactForm.reset();
+      } else {
+        formStatus.textContent =
+          "Could not send right now. Please email iskanderkontukov@gmail.com directly.";
+      }
+    } catch {
+      formStatus.textContent =
+        "Network error. Please email iskanderkontukov@gmail.com directly.";
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
   });
 }
 
